@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowUpRight, Check, FileText, Linkedin, Mail } from 'lucide-react';
-import { AUTHOR, FOR, PROCESS, SERVICES, SITE } from '../data/services';
+import { AUTHOR, FOR, PROCESS, PROOF, SERVICES, SITE } from '../data/services';
 import HeroAnimation from './HeroAnimation';
 import ResultsSection from './ResultsSection';
 import TestimonialsAndFAQ from './TestimonialsAndFAQ';
@@ -107,8 +107,8 @@ const SmartScribeLanding = () => {
               <p className="playbook-byline">Written by <a href={AUTHOR.url} target="_blank" rel="noopener noreferrer">{AUTHOR.name} · @{AUTHOR.handle}</a>, a {AUTHOR.role.toLowerCase()}.</p>
               <div className="hero-stats">
                 <div className="stat-item"><span className="stat-number">{AUTHOR.followers}</span><span className="stat-label">Followers on X</span></div>
-                <div className="stat-item"><span className="stat-number">357.4K</span><span className="stat-label">Impressions, one client month</span></div>
-                <div className="stat-item"><span className="stat-number">2K</span><span className="stat-label">New follows, that month</span></div>
+                <div className="stat-item"><span className="stat-number">{PROOF.impressionsYear}</span><span className="stat-label">Impressions, 1-year analytics</span></div>
+                <div className="stat-item"><span className="stat-number">{PROOF.impressionsFifteenMonths}</span><span className="stat-label">Impressions in 15 months</span></div>
               </div>
             </div>
             <div className="hero-content-right"><HeroAnimation /></div>

@@ -62,13 +62,24 @@
 .playbook-revenue span { margin-left: 12px; }
 .playbook-price span { display: block; }
 .playbook-proof-note { color: var(--text-subtle); font-size: 0.8125rem; line-height: 1.8; margin-top: var(--spacing-lg); }
+.playbook-own-analytics { margin: var(--spacing-2xl) 0; }
 .playbook-case-studies { margin-top: var(--spacing-3xl); }
 .playbook-case-studies .stats-dashboard { margin-bottom: var(--spacing-lg); }
 .playbook-case-identity, .playbook-case-period { color: rgba(255,255,255,0.7); font-family: var(--font-mono); font-size: 0.75rem; }
 .playbook-case-identity { margin-bottom: var(--spacing-sm); text-transform: uppercase; letter-spacing: 0.04em; }
 .playbook-case-period { margin-top: var(--spacing-sm); }
-.playbook-case-studies .dashboard-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.playbook-case-studies .d-stat-value { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.playbook-case-detail { position: relative; z-index: 1; color: rgba(255,255,255,0.78); font-size: 0.975rem; line-height: 1.7; margin: 0 0 var(--spacing-xl); max-width: 52rem; }
+.playbook-case-highlights { position: relative; z-index: 1; list-style: none; margin: var(--spacing-xl) 0 0; color: rgba(255,255,255,0.78); font-size: 0.9375rem; line-height: 1.7; }
+.playbook-case-highlights li { padding-left: 1rem; position: relative; }
+.playbook-case-highlights li + li { margin-top: var(--spacing-sm); }
+.playbook-case-highlights li::before { content: '•'; position: absolute; left: 0; color: var(--emerald); }
+.playbook-proof-shot { position: relative; z-index: 1; margin: var(--spacing-xl) 0 0; }
+.playbook-proof-shot a { display: block; }
+.playbook-proof-shot img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.12); background: #000; }
+.playbook-proof-shot figcaption { margin-top: var(--spacing-sm); color: rgba(255,255,255,0.65); font-size: 0.8125rem; line-height: 1.7; }
+.playbook-proof-shot figcaption a { display: inline; color: inherit; text-underline-offset: 4px; }
+.playbook-own-analytics .dashboard-grid, .playbook-case-studies .dashboard-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.playbook-own-analytics .d-stat-value, .playbook-case-studies .d-stat-value { font-size: clamp(1.75rem, 3vw, 2.5rem); }
 
 .playbook-sample-card { background: var(--white); display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-md); }
 .playbook-sample-card .section-label { margin-bottom: 0; }
@@ -117,8 +128,8 @@
   .section-title, .case-title, .cta-title { font-size: 2rem; line-height: 1.2; }
   .section-header { margin-bottom: var(--spacing-xl); }
   .playbook-proof-grid, .playbook-sample-grid, .about-grid { grid-template-columns: 1fr; }
-  .playbook-case-studies .stats-dashboard { padding: var(--spacing-lg); }
-  .playbook-case-studies .dashboard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-lg); }
+  .playbook-own-analytics, .playbook-case-studies .stats-dashboard { padding: var(--spacing-lg); }
+  .playbook-own-analytics .dashboard-grid, .playbook-case-studies .dashboard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--spacing-lg); }
   .dashboard-title { font-size: 1.25rem; }
   .tech-grid { grid-template-columns: 1fr; }
   .tech-card { border-right: 0; border-bottom: 1px solid var(--border); padding: var(--spacing-lg); }
