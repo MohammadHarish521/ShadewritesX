@@ -74,8 +74,10 @@
 .playbook-case-highlights li + li { margin-top: var(--spacing-sm); }
 .playbook-case-highlights li::before { content: '•'; position: absolute; left: 0; color: var(--emerald); }
 .playbook-proof-shot { position: relative; z-index: 1; margin: var(--spacing-xl) 0 0; }
+.playbook-proof-shot a { display: block; }
 .playbook-proof-shot img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.12); background: #000; }
 .playbook-proof-shot figcaption { margin-top: var(--spacing-sm); color: rgba(255,255,255,0.65); font-size: 0.8125rem; line-height: 1.7; }
+.playbook-proof-shot figcaption a { display: inline; color: inherit; text-underline-offset: 4px; }
 .playbook-own-analytics .dashboard-grid, .playbook-case-studies .dashboard-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .playbook-own-analytics .d-stat-value, .playbook-case-studies .d-stat-value { font-size: clamp(1.75rem, 3vw, 2.5rem); }
 

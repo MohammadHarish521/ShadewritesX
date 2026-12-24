@@ -14,8 +14,10 @@ const CaseStudy = () => (
         )}
         {study.image && (
           <figure className="playbook-proof-shot">
-            <img src={study.image.src} alt={study.image.alt} />
-            <figcaption>{study.image.caption}</figcaption>
+            <a href={study.image.src} target="_blank" rel="noopener noreferrer">
+              <img src={study.image.src} alt={study.image.alt} />
+            </a>
+            <figcaption>{study.image.caption} <a href={study.image.src} target="_blank" rel="noopener noreferrer">Open full screenshot</a>.</figcaption>
           </figure>
         )}
       </article>

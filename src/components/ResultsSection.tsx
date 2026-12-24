@@ -15,8 +15,10 @@ const ResultsSection = () => (
           <div className="dashboard-stat"><dt className="d-stat-label">Followers</dt><dd className="d-stat-value">{AUTHOR.followers}</dd><dd className="d-stat-sub">from 0</dd></div>
         </dl>
         <figure className="playbook-proof-shot">
-          <img src={PROOF.analyticsImage} alt={PROOF.analyticsImageAlt} width={1211} height={1239} />
-          <figcaption>One-year X Analytics for @{AUTHOR.handle}: 25.5M impressions, 135.9K profile visits, and 91.8K bookmarks.</figcaption>
+          <a href={PROOF.analyticsImage} target="_blank" rel="noopener noreferrer">
+            <img src={PROOF.analyticsImage} alt={PROOF.analyticsImageAlt} width={1211} height={1239} />
+          </a>
+          <figcaption>One-year X Analytics for @{AUTHOR.handle}: 25.5M impressions, 135.9K profile visits, and 91.8K bookmarks. <a href={PROOF.analyticsImage} target="_blank" rel="noopener noreferrer">Open full screenshot</a>.</figcaption>
         </figure>
       </article>
       <div className="playbook-proof-grid">
